@@ -1,6 +1,8 @@
 import { useState, useEffect } from "react";
 import "../imports/styles.css";
 import { TypewriterName } from "./components/TypewriterName";
+import { Mail, Linkedin, Github } from "lucide-react";
+import { Button } from "./components/ui/button";
 
 const featuredProjects = [
   {
@@ -463,17 +465,56 @@ export default function App() {
           <div className="section-title">
             <h2>Say Hello</h2>
           </div>
-          <div className="contact-embed">
-            <iframe
-              src="https://docs.google.com/forms/d/e/1FAIpQLSc4CCsWjlqK35Gt6I1Gogt8g1XWBGkhkIEOyJhqxQMCOgfhnw/viewform?embedded=true"
-              width="100%"
-              height="826"
-              frameBorder="0"
-              marginHeight={0}
-              marginWidth={0}
-            >
-              Loading…
-            </iframe>
+          <div className="two-col contact-layout">
+            <div>
+              <p>
+                Looking to collaborate on AI products, full-stack apps, RAG workflows, or computer
+                vision projects? Send a note and I'll get back to you.
+              </p>
+              <p>
+                If contact forms aren't your thing, send me an email at{" "}
+                <a href="mailto:krishnakoundinyachemboli@gmail.com">
+                  krishnakoundinyachemboli@gmail.com
+                </a>
+              </p>
+            </div>
+            <div className="flex flex-col gap-3">
+              <Button
+                asChild
+                className="w-full bg-[var(--matcha)] hover:bg-[var(--matcha-dark)] text-white cursor-pointer"
+              >
+                <a href="mailto:krishnakoundinyachemboli@gmail.com">
+                  <Mail className="size-4" />
+                  Email
+                </a>
+              </Button>
+              <Button
+                asChild
+                className="w-full bg-[var(--matcha)] hover:bg-[var(--matcha-dark)] text-white cursor-pointer"
+              >
+                <a
+                  href="https://www.linkedin.com/in/krishna-koundinya-chemboli-05bb37354"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                >
+                  <Linkedin className="size-4" />
+                  LinkedIn
+                </a>
+              </Button>
+              <Button
+                asChild
+                className="w-full bg-[var(--matcha)] hover:bg-[var(--matcha-dark)] text-white cursor-pointer"
+              >
+                <a
+                  href="https://github.com/kkchemboli"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                >
+                  <Github className="size-4" />
+                  GitHub
+                </a>
+              </Button>
+            </div>
           </div>
         </section>
       </main>
